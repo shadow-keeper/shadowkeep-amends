@@ -22,7 +22,7 @@
   <categories>
     <category blackmarket="Weapons">Ammunition Handloads +DV</category>
     <category blackmarket="Weapons">Ammunition Handloads +AP</category>
-    <category>Possession Homonculi</category>
+    <category>Possession Constructs</category>
     <category>Custom Deck Accessories</category>
   </categories>
   <gears>
@@ -1289,36 +1289,46 @@
       <cost>250</cost>
     </gear>
     <!-- End Region -->
-    <!-- Possession Homonculi -->
+    <!-- Possession Constructs -->
     <gear>
       <id>5b69896a-3c27-43c7-b904-d84959478930</id>
-      <name>Plasteel Homonculus</name>
-      <category>Possession Homonculi</category>
+      <name>Plasteel</name>
+      <category>Possession Constructs</category>
       <rating>10</rating>
       <source>DM</source>
       <page>0</page>
-      <avail>12R</avail>
-      <cost>Rating * 2500</cost>
+      <avail>10+(Rating/2)</avail>
+      <cost>200*Rating</cost>
     </gear>
     <gear>
       <id>a98483bf-1fea-4bee-95b6-7578440cac90</id>
-      <name>Stone Homonculus</name>
-      <category>Possession Homonculi</category>
+      <name>Stone</name>
+      <category>Possession Constructs</category>
       <rating>10</rating>
       <source>DM</source>
       <page>0</page>
-      <avail>8</avail>
-      <cost>Rating * 1000</cost>
+      <avail>14+(Rating/2)</avail>
+      <cost>300*Rating</cost>
     </gear>
     <gear>
       <id>0767c47a-e59b-43f6-bc16-bdf46a551bf1</id>
       <name>Wickerman</name>
-      <category>Possession Homonculi</category>
+      <category>Possession Constructs</category>
       <rating>10</rating>
       <source>DM</source>
       <page>0</page>
-      <avail>0R</avail>
-      <cost>Rating * 100</cost>
+      <avail>10+(Rating/2)</avail>
+      <cost>50*Rating</cost>
+    </gear>
+    <gear>
+      <id>01bf24e7-a894-428c-91b4-71feaced515b</id>
+      <name>Scarecrow</name>
+      <category>Possession Constructs</category>
+      <rating>10</rating>
+      <source>DM</source>
+      <page>0</page>
+      <avail>4+(Rating/2)</avail>
+      <cost>10*Rating</cost>
     </gear>
     <gear>
       <id>bdeb3eb6-25aa-4143-b3fc-308ae345c73c</id>
