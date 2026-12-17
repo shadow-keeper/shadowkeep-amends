@@ -81,6 +81,10 @@
             <max>96</max>
           </selectattribute>
         </selectattributes>
+        <specificattribute>
+          <name>DEP</name>
+          <max>99</max>
+        </specificattribute>
       </bonus>
       <forbidden>
         <oneof>
