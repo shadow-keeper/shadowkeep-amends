@@ -3190,6 +3190,25 @@
       <source>RF</source>
       <page>138</page>
     </quality>
+    <quality>
+      <id>ec878f7a-cf1c-410a-93e3-06de31fa6ad5</id>
+      <name>Unlock Flight</name>
+      <karma>0</karma>
+      <category>Positive</category>
+      <contributetolimit>False</contributetolimit>
+      <doublecareer>False</doublecareer>
+      <bonus>
+        <skillenablemovement>Flight</skillenablemovement>
+      </bonus>
+      <required>
+        <oneof>
+          <spell>Shapechange</spell>
+          <spell>[Critter] Form</spell>
+        </oneof>
+      </required>
+      <source>DM</source>
+      <page>0</page>
+    </quality>
     <!-- Begin MysAd Qualities -->
     <quality>
       <id>30a2a549-4bb9-4d4c-b470-e30c91df2a0a</id>

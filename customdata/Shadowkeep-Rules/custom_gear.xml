@@ -2485,7 +2485,7 @@ Crash: Astral Beacon for equal duration, -1 dicepool on all actions per dose con
       <source>DM</source>
       <page>0</page>
       <avail>20F</avail>
-      <capacity>[3]</capacity>
+      <capacity>[2]</capacity>
       <cost>100000</cost>
       <matrixcmbonus>-2</matrixcmbonus>
       <required>
